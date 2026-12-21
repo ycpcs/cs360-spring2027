@@ -60,7 +60,7 @@ courseInfo.classPeriods = [
  		reading: "Appendix B.4, Ch. 22.2",
  	},
   	{
- 		topic: new TenTopic("Lecture 12: Depth-First Search", "lectures/lecture17.html", "DFS Pseudocode", "handouts/lecture12-dfsalg.pdf", "DFS Example", "handouts/lecture12-dfsex.pdf", "DFS Practice Activity", "handouts/lecture12-dfsact.pdf", "DFS Solution", "handouts/lecture12-dfsact-sol.pdf", "DFS Application Pseudocode", "handouts/lecture12-dfsappalg.pdf", "DFS Application Examples", "handouts/lecture12-dfsappex.pdf", "DFS Application Practice Activity", "handouts/lecture12-dfsappact.pdf", "DFS Application Solution", "handouts/lecture12-dfsappact-sol.pdf", "Empirical Comparison Report Due - 3/12", "assign/emp_comp.html"),
+ 		topic: new TenTopic("Lecture 12: Depth-First Search", "lectures/lecture12.html", "DFS Pseudocode", "handouts/lecture12-dfsalg.pdf", "DFS Example", "handouts/lecture12-dfsex.pdf", "DFS Practice Activity", "handouts/lecture12-dfsact.pdf", "DFS Solution", "handouts/lecture12-dfsact-sol.pdf", "DFS Application Pseudocode", "handouts/lecture12-dfsappalg.pdf", "DFS Application Examples", "handouts/lecture12-dfsappex.pdf", "DFS Application Practice Activity", "handouts/lecture12-dfsappact.pdf", "DFS Application Solution", "handouts/lecture12-dfsappact-sol.pdf", "Empirical Comparison Report Due - 3/12", "assign/emp_comp.html"),
  		reading: "Ch. 22.3&ndash;22.5"
  	},
  	{
