@@ -13,10 +13,9 @@ All problems (unless otherwise noted) are from the course textbook:
 
 **All assignments must be submitted as .pdf files to Canvas**, (see the [Resources](../resources.html) page for a suggested scanning app).
 
->                 Assignment                                | Due Date | Corrections |
+> Assignment                                                | Due Date | Corrections |
 > --------------------------------------------------------- | -------- | ----------- |
-> [Assignment 1](../assign/assign01.html)                   | Jan. 19  | Jan. 21     |
-
+> [Assignment 1](../assign/assign01.html)                   | Jan 19   | Jan 21      |
 
 
 <!--
@@ -28,5 +27,4 @@ All problems (unless otherwise noted) are from the course textbook:
 > Apr 17   | [Assignment 6](../assign/assign06.html)                  | [Assignment 6 Solutions](../assign/sol/assign06sol.pdf) |
 > Apr 26   | [Assignment 7](../assign/assign07.html)                  | [Assignment 7 Solutions](../assign/sol/assign07sol.pdf) |
 > May 8    | [Final Project](../assign/finalproj.html)                | **Upload .pdf to Canvas** |
-
 -->
