@@ -98,13 +98,14 @@ Implement the sort algorithm *as given in the pseudocode below* for merge sort. 
 
 **Deliverables**
 
-With your written homework solutions, include the following for the implementation:
+Upload a .pdf of the [empirical comparison report template](template.docx) completing the **Merge Sort** section to include the following for the implementation:
 
-> -   Your code for *only* the **merge\_sort()** function
 > -   A plot of both empirical range data sets (using separate markers) along with the asymptotic curve fits for all values of *n*
-> -   A "zoomed in" plot of both empirical range data sets (using separate markers) along with the asymptotic curve fits for *small* values of *n*
 > -   A *brief* discussion on the difference (if any) between the asymptotic fits for the different element ranges.
+> -   A "zoomed in" plot of both empirical range data sets (using separate markers) along with the asymptotic curve fits for *small* values of *n*
 > -   A *brief* discussion on the asymptotic fit for small data sets
+> -   A table of the empirical data (without the curve fit columns) in the appendix
+> -   Your code for *only* the **merge\_sort()** function in the appendix
 
 **Hints**
 

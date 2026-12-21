@@ -19,6 +19,8 @@ All problems (unless otherwise noted) are from the course textbook:
 > [Assignment 2](../assign/assign02.html)                   | Jan 28   | Jan 30      |
 > [Assignment 3](../assign/assign03.html)                   | Feb 11   | Feb 13      |
 > [Assignment 4](../assign/assign04.html)                   | Feb 23   | Feb 25      |
+> [Empirical Comparison Report](../assign/emp_comp.html) <br> [Report Template](../assign/template.docx)                  | Mar 12   |       |
+> [Assignment 5](../assign/assign05.html)                   | Mar 16   | Mar 18      |
 
 
 <!--
