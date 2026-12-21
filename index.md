@@ -27,6 +27,8 @@ Welcome to the website for CS 360, Analysis of Algorithms, at York College.  All
 * **Mar 2,4 - NO CLASS - WINTER BREAK**
 * **Mar 12** - [Empirical Comparison Report](assign/emp_comp.html) Due. Upload a **SINGLE** pdf to Canvas by 11:59pm
 * **Mar 16** - [Assignment 5](assign/assign05.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Mar 18**
+* **Mar 23** - [Assignment 6](assign/assign06.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Mar 25**
+* **Mar 25 - EXAM III**
 
 <!--
 * **Jan 26** &mdash; Welcome back!

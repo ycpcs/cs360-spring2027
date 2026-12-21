@@ -3,7 +3,7 @@ layout: default
 title: "Assignment 5"
 ---
 
-**Due: Tues, Mar 16rd in class** Late assignments will be penalized 20% per day.
+**Due: Tues, Mar 16th in class** Late assignments will be penalized 20% per day.
 
 Book Questions from *Introduction to Algorithms - 4th ed.*
 ==========================================================
