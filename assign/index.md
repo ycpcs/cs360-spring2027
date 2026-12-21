@@ -16,6 +16,7 @@ All problems (unless otherwise noted) are from the course textbook:
 > Assignment                                                | Due Date | Corrections |
 > --------------------------------------------------------- | -------- | ----------- |
 > [Assignment 1](../assign/assign01.html)                   | Jan 19   | Jan 21      |
+> [Assignment 2](../assign/assign02.html)                   | Jan 28   | Jan 30      |
 
 
 <!--
