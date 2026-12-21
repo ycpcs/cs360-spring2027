@@ -29,6 +29,10 @@ Welcome to the website for CS 360, Analysis of Algorithms, at York College.  All
 * **Mar 16** - [Assignment 5](assign/assign05.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Mar 18**
 * **Mar 23** - [Assignment 6](assign/assign06.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Mar 25**
 * **Mar 25 - EXAM III**
+* **Apr 6** - [Assignment 7](assign/assign07.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Apr 8**
+* **Apr 13** - [Assignment 8](assign/assign08.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Apr 15**
+* **Apr 15 - EXAM IV**
+* **May 4** - [Final Project Report](assign/finalproj.html) and **Presentations 10:15am-12:15pm**. Upload a **SINGLE** pdf to Canvas by 10:15am
 
 <!--
 * **Jan 26** &mdash; Welcome back!

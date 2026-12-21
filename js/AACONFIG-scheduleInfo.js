@@ -105,14 +105,14 @@ courseInfo.classPeriods = [
  		topic: new Topic("Machine Learning", "")
  	},
  	{
- 		topic: new Topic("** Student Presentations", "")
+ 		topic: new Topic("Machine Learning", "")
  	},
 ];
 
 // The following is for the college-scheduled final exam.
 // It is not used if final is on last day of class"
 courseInfo.finalExamDates = [
-		new FinalExamDay("101", new Date("05/04/2027 10:15:00")),
+		new FinalExamDay("Student Presentations 10:15am-12:15pm", new Date("05/04/2027 10:15:00")),
 //		new FinalExamDay("103", new Date("12/13/2019 12:45:00")),
 //		new FinalExamDay("104", new Date("12/13/2019 15:00:00"))
 ];

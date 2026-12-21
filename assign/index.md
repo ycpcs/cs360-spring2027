@@ -22,6 +22,8 @@ All problems (unless otherwise noted) are from the course textbook:
 > [Empirical Comparison Report](../assign/emp_comp.html) <br> [Report Template](../assign/template.docx)                  | Mar 12   |       |
 > [Assignment 5](../assign/assign05.html)                   | Mar 16   | Mar 18      |
 > [Assignment 6](../assign/assign06.html)                   | Mar 23   | Mar 25      |
+> [Assignment 7](../assign/assign07.html)                   | Apr 6    | Apr 8       |
+> [Assignment 8](../assign/assign08.html)                   | Apr 13   | Apr 15      |
 
 
 <!--
