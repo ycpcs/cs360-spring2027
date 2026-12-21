@@ -24,7 +24,7 @@ Implementation - insertion sort.
 > >
 > > (c) - What must be true both **before** and **after** the *outer* loop executes (consider what the outer loop does)? Remember you must show it holds for *initialization*, *maintenance*, and *termination* conditions.
 > >
-> > (d) - Note this version of bubble-sort uses *fixed* iteration loops, i.e. no **while** statements. Construct a table as shown in class to determine the *worst-case* runtime and define a counter variable *t*<sub>i<\sub> for the number of times the if *condition* is true for each outer iteration *i*.
+> > (d) - Note this version of bubble-sort uses *fixed* iteration loops, i.e. no **while** statements. Construct a table as shown in class to determine the *worst-case* runtime and define a counter variable *t*<sub>*i*</sub> for the number of times the if *condition* is true for each outer iteration *i*.
 
 Implementation
 --------------
