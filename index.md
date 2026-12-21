@@ -18,6 +18,10 @@ Welcome to the website for CS 360, Analysis of Algorithms, at York College.  All
 
 ## News
 * **Jan 12** &mdash; Welcome back!
+* **Jan 19** - [Assignment 1](assign/assign01.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Jan 21**
+* **Jan 28** - [Assignment 2](assign/assign02.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Jan 30**
+* **Feb 2 - EXAM I.**
+* **Feb 11** - [Assignment 3](assign/assign03.html) Due, upload .pdf to Canvas. Upload *corrected* .pdf to Canvas by **Feb 13**
 
 <!--
 * **Jan 26** &mdash; Welcome back!

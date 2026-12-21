@@ -23,15 +23,15 @@ Implementation - Merge sort
 *Binary Search*
 
     Binary-Search(A, v, low, high)
-    1  if low <= high                   // Still elements to check
-    2     mid = (low+high)/2            // Get midpoint of remaining elements
-    3     if v = A[mid]                 // Value found!
+    1  if low <= high                         // Still elements to check
+    2     mid = (low+high)/2                  // Get midpoint of remaining elements
+    3     if v = A[mid]                       // Value found!
     4        return mid
-    5     if v < A[mid]                 // Discard lower half
+    5     if v < A[mid]                       // Discard lower half
     6        Binary-Search(A, v, low, mid-1)
-    7     else                          // Discard upper half
+    7     else                                // Discard upper half
     8        Binary-Search(A, v, mid+1, high)
-    9  return nil                       // Value not found
+    9  return nil                             // Value not found
 
 > 3-2 - Refer to the properties of logs and exponentials in section 3.3, particularly eq. 3.21, 3.28, and the following properties
 >
