@@ -13,6 +13,6 @@ It is recommended to look over the lecture notes and/or reading <i>before</i> yo
 
 <script>
 	console.log("Generating calendar!");
-	autogenCalendar({ omitLabs: true, omitFinalExams: true });
+	autogenCalendar({ omitLabs: true, omitFinalExams: false });
 	console.log("Done generating calendar!");
 </script>
