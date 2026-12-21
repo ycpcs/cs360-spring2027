@@ -14,7 +14,7 @@ Instructor:
 
 > Section(s) | Instructor | Office hours
 > ---------- | ---------- | ------------
-> 101 (11:00AM-12:15PM KEC119) | David Babcock <dbabcock@ycp.edu> KEC 117 | or by appointment
+> 101 (11:00AM-12:15PM KEC119) | David Babcock <br> <dbabcock@ycp.edu> <br> KEC 117 | or by appointment
 
 Course Description
 ------------------
