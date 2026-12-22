@@ -97,9 +97,9 @@ Reading assignments are posted on the [course schedule](schedule.html). I expect
 
 ### Homework assignments
 
-Programming assignments will consist of written questions along with occasional implementation of *pseudocode* algorithmic solutions to the problems. Collaboration on homework assignments is encouraged, but each student must submit their own solutions that demonstrate their understanding of the material.
+Homework assignments will consist of primarily written questions along with occasional implementation of *pseudocode* algorithms. Collaboration on homework assignments is encouraged, but each student must submit their own solutions that demonstrate their understanding of the material.
 
-Each student will submit both their original solutions and their corrected assignment using the posted solutions making corrections **in red ink.** Initial assignment submissions will be graded based on **effort** towards completing the problems, *not* on correctness. Corrected assignments will be graded based on *sufficient* corrections (including marking problems as correct) to demonstrate review of the posted solutions. 
+Each student will submit both their original attempt and their corrected assignment using the posted solutions making corrections **in red ink.** Initial assignment submissions will be graded based on **effort** towards completing the problems, *not* on correctness. Corrected assignments will be graded based on *sufficient* corrections (including marking problems as correct) to demonstrate review of the posted solutions. 
 
 All homework assignments will be submitted as **.pdf** files to Canvas. If you have handwritten solutions, **PLEASE USE A SCANNER APP** to generate the .pdf. **You are responsible for ensuring your submission is legible.** 
 
